@@ -1,4 +1,8 @@
 ## CHANGELOG
+### 1.2.1 *[30 Nov 2026]*
+- Maintenance
+    - Remove build machine paths from the xcframework (ABI `ConstValues` and binary debug info)
+
 ### 1.2.0 *[5 Jun 2026]*
 - Enhancements
     - Add `release` tag in Sentry dashboard
