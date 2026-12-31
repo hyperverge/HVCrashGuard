@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "HVCrashGuard",
-            url: "https://hvsdk.s3.ap-south-1.amazonaws.com/ios/release/hvcrashguard/2.1.0/HVCrashGuard-2.1.0-XCFramework.zip",
-            checksum: "375214887cf2b819f1d71c80050a999b87ab3a268418aa3769970aca25fe9f09"
+            url: "https://hvsdk.s3.ap-south-1.amazonaws.com/ios/release/hvcrashguard/2.1.1/HVCrashGuard-2.1.1-XCFramework.zip",
+            checksum: "85252525e82e9439e085536f922be75832c20357c11ec42cb7923d69735edfd3"
         )
     ]
 )
